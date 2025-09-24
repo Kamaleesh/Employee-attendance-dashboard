@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Attendance</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 20px;
+      background-image: url(image.png);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    h1 {
+      text-align: center;
+      color: black;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px 0;
+    }
+
+    .card {
+      background-color: #fff;
+      padding: 15px 25px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      width: 150px;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      color: #007bff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background-color: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    th,
+    td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .buttons a {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 0 10px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .buttons a:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Employee Attendance</h1>
+
+  <div class="container">
+    <div class="card">
+      <h2>8</h2>
+      <p>Present</p>
+    </div>
+    <div class="card">
+      <h2>2</h2>
+      <p>Absent</p>
+    </div>
+    <div class="card">
+      <h2>0</h2>
+      <p>Late</p>
+    </div>
+  </div>
+
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>John Doe</td>
+      <td>Present</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Jane Smith</td>
+      <td>Absent</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Mike Johnson</td>
+      <td>Present</td>
+    </tr>
+  </table>
+
+  <div class="buttons">
+    <a href="employee-details.html">Employee Details</a>
+    <a href="index.html">Logout</a>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee attendance</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(image.png);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        .login-box h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .login-box label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+
+        .login-box input[type="text"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .button {
+            text-decoration: none;
+            text-align: center;
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007BFF;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-box">
+        <h1>Login</h1>
+        <form>
+            <label>Username</label>
+            <input type="text" id="Username" name="Username" placeholder="Enter Username" required>
+            <label>Password</label>
+            <input type="password" id="Password" name="Password" placeholder="Entre Password" required>
+            <a href="dashboard.html" class="button">Login</a>
+        </form>
+
+        <div class="register">
+            <p>Don't have an account?<a href="registration.html">Register</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
